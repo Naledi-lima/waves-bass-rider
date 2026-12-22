@@ -62,3 +62,4 @@ Set the Target to the average level of the whole part, not the peak, and leave R
 Waves Bass Rider is a product of Waves Audio Ltd. Product names and trademarks are the property of their respective owners. This page is an independent write-up and is not affiliated with or endorsed by Waves.
 
 <!-- m:08487074ca -->
+
